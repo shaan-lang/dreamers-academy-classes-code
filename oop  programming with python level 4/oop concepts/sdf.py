@@ -1,0 +1,2 @@
+emp =[]
+print(type(emp))

@@ -1,0 +1,5 @@
+visit toscrape
+
+check books section and scrap title, price, rating and availability
+
+and store it in a csv file

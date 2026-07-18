@@ -1,0 +1,9 @@
+Algorithm for Printing all list items individually from a list:
+
+Steps:
+
+1. Start the process
+2. Create a list
+3.Append some list items into a list
+4.Run a FOR loop where everytime one item will be picked for printing.
+5.Stop the process

@@ -1,0 +1,5 @@
+visit apex website
+
+and scrap images and headings from the website
+
+also links
